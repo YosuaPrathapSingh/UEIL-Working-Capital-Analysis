@@ -6,8 +6,6 @@ MBA summer project by **Yosua Prathap Singh**
 
 - **Institute:** TKM Institute of Management, Kollam
 - **University:** University of Kerala  
-- **Company studied:** United Electrical Industries Ltd. (UEIL), Kollam, a Kerala Government company
-- **Project guide:** Prof. Rincy Raju
 - **Project period:** 22 July 2025 – 30 September 2025
 
 ## Objectives
